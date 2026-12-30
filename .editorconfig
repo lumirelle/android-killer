@@ -24,3 +24,7 @@ tab_width = 4
 
 [*.md]
 trim_trailing_whitespace = false
+
+[{bin,tools,cfgs/injectcode,plugins}/**]
+trim_trailing_whitespace = false
+insert_final_newline = unset
