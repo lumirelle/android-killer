@@ -1,0 +1,27 @@
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+tab_width = 2
+
+trim_trailing_whitespace = true
+end_of_line = lf
+insert_final_newline = true
+
+[*.{py,rs,zig,java,kt,kts,c,cpp,h}]
+indent_size = 4
+tab_width = 4
+
+[*.go]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+[{Makefile,makefile,GNUmakefile,*.mk}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+[*.md]
+trim_trailing_whitespace = false
