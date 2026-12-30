@@ -5,7 +5,7 @@ return {
   opts = {
     options = {
       opt = {
-        fileencodings = "ucs-bom,utf-8,gbk,gb18030,latin1",
+        fileencodings = "ucs-bom,gbk,gb18030,latin1",
       },
     },
   },
